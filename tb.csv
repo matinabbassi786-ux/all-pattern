@@ -1,0 +1,29 @@
+,MS Zoning,Street,Lot Shape,Land Contour,Utilities,Lot Config,Land Slope,Neighborhood,Condition 1,Condition 2,Bldg Type,House Style,Roof Style,Roof Matl,Exterior 1st,Exterior 2nd,Mas Vnr Type,Exter Qual,Exter Cond,Foundation,Bsmt Qual,Bsmt Cond,Bsmt Exposure,BsmtFin Type 1,BsmtFin Type 2,Heating,Heating QC,Central Air,Electrical,Kitchen Qual,Functional,Fireplace Qu,Garage Type,Garage Finish,Garage Qual,Garage Cond,Paved Drive,Pool QC,Fence,Misc Feature,Sale Type,Sale Condition
+0,RL,Pave,IR1,Lvl,AllPub,Corner,Gtl,NAmes,Norm,Norm,1Fam,1Story,Hip,CompShg,BrkFace,Plywood,Stone,TA,TA,CBlock,TA,Gd,Gd,BLQ,Unf,GasA,Fa,Y,SBrkr,TA,Typ,Gd,Attchd,Fin,TA,TA,P,,,,WD ,Normal
+1,RH,Grvl,Reg,HLS,NoSewr,Inside,Mod,Gilbert,Feedr,Feedr,TwnhsE,2Story,Gable,WdShake,VinylSd,VinylSd,,Gd,Gd,PConc,Gd,TA,No,Rec,LwQ,GasW,TA,N,FuseA,Gd,Mod,,BuiltIn,Unf,,,Y,Ex,MnPrv,Gar2,New,Partial
+2,FV,,IR2,Bnk,NoSeWa,CulDSac,Sev,StoneBr,PosN,PosA,Twnhs,1.5Fin,Mansard,Tar&Grv,Wd Sdng,Wd Sdng,BrkFace,Ex,Fa,Wood,Ex,,Mn,ALQ,BLQ,Grav,Ex,,FuseF,Ex,Min1,TA,Basment,RFn,Fa,Fa,N,Gd,GdPrv,Shed,COD,Family
+3,RM,,IR3,Low,,FR2,,NWAmes,RRNe,PosN,Duplex,SFoyer,Gambrel,WdShngl,CemntBd,BrkFace,BrkCmn,Fa,Po,BrkTil,,Po,Av,GLQ,Rec,Wall,Gd,,FuseP,Fa,Min2,Po,Detchd,,Gd,Gd,,TA,GdWo,Othr,ConLI,Abnorml
+4,C (all),,,,,FR3,,Somerst,RRAe,Artery,2fmCon,SLvl,Shed,Membran,HdBoard,CmentBd,CBlock,,Ex,Slab,Fa,Fa,,Unf,,Floor,Po,,,Po,Maj1,Ex,,,Ex,Ex,,Fa,MnWw,Elev,Con,Alloca
+5,I (all),,,,,,,BrDale,Artery,RRNn,,2.5Unf,Flat,ClyTile,Plywood,HdBoard,,,,Stone,Po,Ex,,LwQ,GLQ,OthW,,,Mix,,Maj2,Fa,CarPort,,Po,Po,,,,TenC,ConLD,AdjLand
+6,A (agr),,,,,,,NPkVill,PosA,RRAe,,1.5Unf,,Roll,MetalSd,Wd Shng,,,,,,,,,ALQ,,,,,,Sev,,2Types,,,,,,,,Oth,
+7,,,,,,,,NridgHt,RRAn,RRAn,,2.5Fin,,Metal,AsbShng,MetalSd,,,,,,,,,,,,,,,Sal,,,,,,,,,,ConLw,
+8,,,,,,,,Blmngtn,RRNn,,,,,,WdShing,ImStucc,,,,,,,,,,,,,,,,,,,,,,,,,CWD,
+9,,,,,,,,NoRidge,,,,,,,Stucco,Brk Cmn,,,,,,,,,,,,,,,,,,,,,,,,,VWD,
+10,,,,,,,,SawyerW,,,,,,,AsphShn,AsbShng,,,,,,,,,,,,,,,,,,,,,,,,,,
+11,,,,,,,,Sawyer,,,,,,,BrkComm,Stucco,,,,,,,,,,,,,,,,,,,,,,,,,,
+12,,,,,,,,Greens,,,,,,,CBlock,AsphShn,,,,,,,,,,,,,,,,,,,,,,,,,,
+13,,,,,,,,BrkSide,,,,,,,PreCast,CBlock,,,,,,,,,,,,,,,,,,,,,,,,,,
+14,,,,,,,,OldTown,,,,,,,Stone,Stone,,,,,,,,,,,,,,,,,,,,,,,,,,
+15,,,,,,,,IDOTRR,,,,,,,ImStucc,PreCast,,,,,,,,,,,,,,,,,,,,,,,,,,
+16,,,,,,,,ClearCr,,,,,,,,Other,,,,,,,,,,,,,,,,,,,,,,,,,,
+17,,,,,,,,SWISU,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+18,,,,,,,,Edwards,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+19,,,,,,,,CollgCr,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+20,,,,,,,,Crawfor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+21,,,,,,,,Blueste,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+22,,,,,,,,Mitchel,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+23,,,,,,,,Timber,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+24,,,,,,,,MeadowV,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+25,,,,,,,,Veenker,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+26,,,,,,,,GrnHill,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+27,,,,,,,,Landmrk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
