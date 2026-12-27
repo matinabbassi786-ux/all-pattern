@@ -381,7 +381,7 @@ Garage Yr Blt is classified as a **Perfect V** pattern based on the repeated V-s
 
 This is a visual classification. Further statistical testing is required to verify the consistency and significance of the pattern.
 
-# Pattern Discovery: Categorical Feature Combinations
+# Categorical Feature Combinations
 
 **Dataset:** Ames Housing  
 **Total Observations:** 2,930  
