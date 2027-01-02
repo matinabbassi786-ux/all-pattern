@@ -1123,4 +1123,3 @@ The combination Norm + Norm + 1Fam + 1Story has the largest individual frequency
 **Observation 6 — Frequency concentration**
 
 The ten highest-frequency combinations account for 205 out of 213 houses, approximately 96.24%.
-
