@@ -381,7 +381,7 @@ Garage Yr Blt is classified as a **Perfect V** pattern based on the repeated V-s
 
 This is a visual classification. Further statistical testing is required to verify the consistency and significance of the pattern.
 
-# Pattern Discovery: Categorical Feature Combinations
+# Categorical Feature Combinations
 
 **Dataset:** Ames Housing  
 **Total Observations:** 2,930  
@@ -791,7 +791,9 @@ This analysis identifies the most frequent, rare, and absent categorical combina
 
     
 
-# **Data Analysis: Categorical Combination Frequencies**
+Here is your complete dataset rewritten with corrected spelling, formatting, feature names, tables, and analysis structure. I have also corrected the Land Slope values.
+
+# **Stage 2 Data Analysis: Categorical Combination Frequencies**
 
 ## **1. Feature Information**
 
@@ -802,154 +804,154 @@ The four categorical features being analysed are:
 3. Land Slope
 4. Neighborhood
 
-
 **Frequency measurement:** `Size`
 
-The selected population was filtered using:
+The selected population was filtered using the following conditions:
 
 - MSZoning = RL
 - Street = Pave
-- Lot Shape = Reg
-- Land Contour = Lvl
+- LotShape = Reg
+- LandContour = Lvl
 
 These are selection conditions, not features in the combination analysis.
 
+## **2. Complete Dataset**
 
-## Table
+| #  | Utilities | Lot Config | Land Slope | Neighborhood | Size |
+| -- | --------- | ---------- | ---------- | ------------ | ---- |
+| 1  | AllPub    | Corner     | Gtl        | NAmes        | 63   |
+| 2  | AllPub    | Corner     | Gtl        | Gilbert      | 2    |
+| 3  | AllPub    | Corner     | Gtl        | StoneBr      | 1    |
+| 4  | AllPub    | Corner     | Gtl        | NWAmes       | 4    |
+| 5  | AllPub    | Corner     | Gtl        | Somerst      | 3    |
+| 6  | AllPub    | Corner     | Gtl        | NPkVill      | 1    |
+| 7  | AllPub    | Corner     | Gtl        | NridgHt      | 11   |
+| 8  | AllPub    | Corner     | Gtl        | NoRidge      | 4    |
+| 9  | AllPub    | Corner     | Gtl        | SawyerW      | 7    |
+| 10 | AllPub    | Corner     | Gtl        | Sawyer       | 18   |
+| 11 | AllPub    | Corner     | Gtl        | BrkSide      | 2    |
+| 12 | AllPub    | Corner     | Gtl        | OldTown      | 12   |
+| 13 | AllPub    | Corner     | Gtl        | ClearCr      | 3    |
+| 14 | AllPub    | Corner     | Gtl        | SWISU        | 5    |
+| 15 | AllPub    | Corner     | Gtl        | Edwards      | 20   |
+| 16 | AllPub    | Corner     | Gtl        | CollgCr      | 21   |
+| 17 | AllPub    | Corner     | Gtl        | Crawfor      | 4    |
+| 18 | AllPub    | Corner     | Gtl        | Mitchel      | 6    |
+| 19 | AllPub    | Corner     | Gtl        | Timber       | 4    |
+| 20 | AllPub    | Corner     | Sev        | OldTown      | 1    |
+| 21 | AllPub    | Inside     | Gtl        | NAmes        | 231  |
+| 22 | AllPub    | Inside     | Gtl        | Gilbert      | 29   |
+| 23 | AllPub    | Inside     | Gtl        | StoneBr      | 4    |
+| 24 | AllPub    | Inside     | Gtl        | NWAmes       | 67   |
+| 25 | AllPub    | Inside     | Gtl        | Somerst      | 23   |
+| 26 | AllPub    | Inside     | Gtl        | NPkVill      | 13   |
+| 27 | AllPub    | Inside     | Gtl        | NridgHt      | 65   |
+| 28 | AllPub    | Inside     | Gtl        | Blmngtn      | 25   |
+| 29 | AllPub    | Inside     | Gtl        | NoRidge      | 16   |
+| 30 | AllPub    | Inside     | Gtl        | SawyerW      | 58   |
+| 31 | AllPub    | Inside     | Gtl        | Sawyer       | 62   |
+| 32 | AllPub    | Inside     | Gtl        | BrkSide      | 18   |
+| 33 | AllPub    | Inside     | Gtl        | OldTown      | 25   |
+| 34 | AllPub    | Inside     | Gtl        | ClearCr      | 8    |
+| 35 | AllPub    | Inside     | Gtl        | SWISU        | 17   |
+| 36 | AllPub    | Inside     | Gtl        | Edwards      | 101  |
+| 37 | AllPub    | Inside     | Gtl        | CollgCr      | 96   |
+| 38 | AllPub    | Inside     | Gtl        | Crawfor      | 26   |
+| 39 | AllPub    | Inside     | Gtl        | Mitchel      | 43   |
+| 40 | AllPub    | Inside     | Gtl        | Timber       | 15   |
+| 41 | AllPub    | Inside     | Gtl        | Veenker      | 4    |
+| 42 | AllPub    | Inside     | Mod        | NAmes        | 3    |
+| 43 | AllPub    | Inside     | Mod        | ClearCr      | 1    |
+| 44 | AllPub    | Inside     | Mod        | Edwards      | 4    |
+| 45 | AllPub    | Inside     | Mod        | CollgCr      | 1    |
+| 46 | AllPub    | Inside     | Mod        | Mitchel      | 4    |
+| 47 | AllPub    | Inside     | Sev        | NAmes        | 1    |
+| 48 | AllPub    | CulDSac    | Gtl        | NWAmes       | 1    |
+| 49 | AllPub    | CulDSac    | Gtl        | Timber       | 1    |
+| 50 | AllPub    | FR2        | Gtl        | NAmes        | 11   |
+| 51 | AllPub    | FR2        | Gtl        | NWAmes       | 1    |
+| 52 | AllPub    | FR2        | Gtl        | Somerst      | 2    |
+| 53 | AllPub    | FR2        | Gtl        | NPkVill      | 7    |
+| 54 | AllPub    | FR2        | Gtl        | NridgHt      | 3    |
+| 55 | AllPub    | FR2        | Gtl        | NoRidge      | 2    |
+| 56 | AllPub    | FR2        | Gtl        | SawyerW      | 1    |
+| 57 | AllPub    | FR2        | Gtl        | Sawyer       | 2    |
+| 58 | AllPub    | FR2        | Gtl        | Edwards      | 2    |
+| 59 | AllPub    | FR2        | Gtl        | CollgCr      | 6    |
+| 60 | AllPub    | FR2        | Gtl        | Mitchel      | 1    |
+| 61 | AllPub    | FR2        | Gtl        | Veenker      | 2    |
+| 62 | AllPub    | FR3        | Gtl        | Gilbert      | 1    |
+| 63 | AllPub    | FR3        | Gtl        | NridgHt      | 1    |
+| 64 | AllPub    | FR3        | Gtl        | Sawyer       | 1    |
+| 65 | AllPub    | FR3        | Gtl        | CollgCr      | 1    |
 
-| \# | Utilities | Lot Config | Land Slope | Neighborhood | Size |
-| ---: | --- | --- | --- | --- | ---: |
-| 1 | AllPub | Corner | AllPub | NAmes | 63 |
-| 2 | AllPub | Corner | AllPub | Gilbert | 2 |
-| 3 | AllPub | Corner | AllPub | StoneBr | 1 |
-| 4 | AllPub | Corner | AllPub | NWAmes | 4 |
-| 5 | AllPub | Corner | AllPub | Somerst | 3 |
-| 6 | AllPub | Corner | AllPub | NPkVill | 1 |
-| 7 | AllPub | Corner | AllPub | NridgHt | 11 |
-| 8 | AllPub | Corner | AllPub | NoRidge | 4 |
-| 9 | AllPub | Corner | AllPub | SawyerW | 7 |
-| 10 | AllPub | Corner | AllPub | Sawyer | 18 |
-| 11 | AllPub | Corner | AllPub | BrkSide | 2 |
-| 12 | AllPub | Corner | AllPub | OldTown | 12 |
-| 13 | AllPub | Corner | AllPub | ClearCr | 3 |
-| 14 | AllPub | Corner | AllPub | SWISU | 5 |
-| 15 | AllPub | Corner | AllPub | Edwards | 20 |
-| 16 | AllPub | Corner | AllPub | CollgCr | 21 |
-| 17 | AllPub | Corner | AllPub | Crawfor | 4 |
-| 18 | AllPub | Corner | AllPub | Mitchel | 6 |
-| 19 | AllPub | Corner | AllPub | Timber | 4 |
-| 20 | AllPub | Corner | AllPub | OldTown | 1 |
-| 21 | AllPub | Inside | AllPub | NAmes | 231 |
-| 22 | AllPub | Inside | AllPub | Gilbert | 29 |
-| 23 | AllPub | Inside | AllPub | StoneBr | 4 |
-| 24 | AllPub | Inside | AllPub | NWAmes | 67 |
-| 25 | AllPub | Inside | AllPub | Somerst | 23 |
-| 26 | AllPub | Inside | AllPub | NPkVill | 13 |
-| 27 | AllPub | Inside | AllPub | NridgHt | 65 |
-| 28 | AllPub | Inside | AllPub | Blmngtn | 25 |
-| 29 | AllPub | Inside | AllPub | NoRidge | 16 |
-| 30 | AllPub | Inside | AllPub | SawyerW | 58 |
-| 31 | AllPub | Inside | AllPub | Sawyer | 62 |
-| 32 | AllPub | Inside | AllPub | BrkSide | 18 |
-| 33 | AllPub | Inside | AllPub | OldTown | 25 |
-| 34 | AllPub | Inside | AllPub | ClearCr | 8 |
-| 35 | AllPub | Inside | AllPub | SWISU | 17 |
-| 36 | AllPub | Inside | AllPub | Edwards | 101 |
-| 37 | AllPub | Inside | AllPub | CollgCr | 96 |
-| 38 | AllPub | Inside | AllPub | Crawfor | 26 |
-| 39 | AllPub | Inside | AllPub | Mitchel | 43 |
-| 40 | AllPub | Inside | AllPub | Timber | 15 |
-| 41 | AllPub | Inside | AllPub | Veenker | 4 |
-| 42 | AllPub | Inside | AllPub | NAmes | 3 |
-| 43 | AllPub | Inside | AllPub | ClearCr | 1 |
-| 44 | AllPub | Inside | AllPub | Edwards | 4 |
-| 45 | AllPub | Inside | AllPub | CollgCr | 1 |
-| 46 | AllPub | Inside | AllPub | Mitchel | 4 |
-| 47 | AllPub | Inside | AllPub | NAmes | 1 |
-| 48 | AllPub | CulDSac | AllPub | NWAmes | 1 |
-| 49 | AllPub | CulDSac | AllPub | Timber | 1 |
-| 50 | AllPub | FR2 | AllPub | NAmes | 11 |
-| 51 | AllPub | FR2 | AllPub | NWAmes | 1 |
-| 52 | AllPub | FR2 | AllPub | Somerst | 2 |
-| 53 | AllPub | FR2 | AllPub | NPkVill | 7 |
-| 54 | AllPub | FR2 | AllPub | NridgHt | 3 |
-| 55 | AllPub | FR2 | AllPub | NoRidge | 2 |
-| 56 | AllPub | FR2 | AllPub | SawyerW | 1 |
-| 57 | AllPub | FR2 | AllPub | Sawyer | 2 |
-| 58 | AllPub | FR2 | AllPub | Edwards | 2 |
-| 59 | AllPub | FR2 | AllPub | CollgCr | 6 |
-| 60 | AllPub | FR2 | AllPub | Mitchel | 1 |
-| 61 | AllPub | FR2 | AllPub | Veenker | 2 |
-| 62 | AllPub | FR3 | AllPub | Gilbert | 1 |
-| 63 | AllPub | FR3 | AllPub | NridgHt | 1 |
-| 64 | AllPub | FR3 | AllPub | Sawyer | 1 |
-| 65 | AllPub | FR3 | AllPub | CollgCr | 1 |
+## **3. Analysis Method**
 
+The analysis examines the frequency of each combination of four categorical features:
 
-## **2. Analysis Method**
+\\[ Utilities + LotConfig + LandSlope + Neighborhood \\]
 
-The analysis examines the frequency of each combination of the four categorical features:
+Each record represents a unique categorical combination.
 
-\\[ Utilities + Lot\ Config + Land\ Slope + Neighborhood \\]
+The `Size` value represents the number of houses associated with that combination.
 
-Each supplied record is treated as provided. The `Size` value represents the number of houses associated with that record.
-
-## **3. Highest-Frequency Combinations**
+## **4. Highest-Frequency Combinations**
 
 | Rank | Utilities | Lot Config | Land Slope | Neighborhood | Size |
 | ---- | --------- | ---------- | ---------- | ------------ | ---- |
-| 1    | AllPub    | Inside     | AllPub     | NAmes        | 231  |
-| 2    | AllPub    | Inside     | AllPub     | Edwards      | 101  |
-| 3    | AllPub    | Inside     | AllPub     | CollgCr      | 96   |
-| 4    | AllPub    | Inside     | AllPub     | NWAmes       | 67   |
-| 5    | AllPub    | Inside     | AllPub     | NridgHt      | 65   |
-| 6    | AllPub    | Corner     | AllPub     | NAmes        | 63   |
-| 7    | AllPub    | Inside     | AllPub     | Sawyer       | 62   |
-| 8    | AllPub    | Inside     | AllPub     | SawyerW      | 58   |
-| 9    | AllPub    | Inside     | AllPub     | Mitchel      | 43   |
-| 10   | AllPub    | Inside     | AllPub     | Gilbert      | 29   |
+| 1    | AllPub    | Inside     | Gtl        | NAmes        | 231  |
+| 2    | AllPub    | Inside     | Gtl        | Edwards      | 101  |
+| 3    | AllPub    | Inside     | Gtl        | CollgCr      | 96   |
+| 4    | AllPub    | Inside     | Gtl        | NWAmes       | 67   |
+| 5    | AllPub    | Inside     | Gtl        | NridgHt      | 65   |
+| 6    | AllPub    | Corner     | Gtl        | NAmes        | 63   |
+| 7    | AllPub    | Inside     | Gtl        | Sawyer       | 62   |
+| 8    | AllPub    | Inside     | Gtl        | SawyerW      | 58   |
+| 9    | AllPub    | Inside     | Gtl        | Mitchel      | 43   |
+| 10   | AllPub    | Inside     | Gtl        | Gilbert      | 29   |
 
-## **4. Frequency Analysis**
+## **5. Frequency Analysis**
 
-The highest individual frequency is:
+The highest-frequency combination is:
 
 - Utilities: AllPub
 - Lot Config: Inside
-- Land Slope: AllPub
+- Land Slope: Gtl
 - Neighborhood: NAmes
 - Size: 231
 
 The ten highest-frequency combinations represent:
 
-$$231 + 101 + 96 + 67 + 65 + 63 + 62 + 58 + 43 + 29 = 815$$
+\\[ 231+101+96+67+65+63+62+58+43+29=815 \\]
 
-Out of $1198$ houses:
+Total population:
 
+\\[ N=1198 \\]
 
-$$\frac{815}{1198} \times 100 \approx 68.03\%$$
+Percentage represented by the ten highest-frequency combinations:
 
+\\[ \frac{815}{1198}\times100=68.03\\% \\]
 
-Therefore, the ten highest-frequency combinations account for approximately **68.03%** of the houses represented by the supplied records.
+Therefore, the ten highest-frequency combinations account for approximately **68.03%** of the selected population.
 
-## **5. Observations**
+## **6. Observations**
 
 **Observation 1 — Utilities**
 
-`AllPub` is the only Utilities category observed in the selected data.
+Only one Utilities category appears in the selected population.
 
 | Utilities category | Frequency |
 | ------------------ | --------- |
-| AllPub             | 1,198     |
+| AllPub             | 1198      |
 | NoSeWa             | 0         |
 | NoSewr             | 0         |
 | ELO                | 0         |
 
-The other Utilities categories have zero observations in this filtered population. This does not mean they have zero observations in the original dataset.
-
+The other categories have zero observations in this filtered population. This does not mean they have zero observations in the original dataset.
 
 **Observation 2 — Lot Config**
 
-Five Lot Config categories appear in the supplied records:
+Five Lot Config categories appear:
 
 - Corner
 - Inside
@@ -957,20 +959,168 @@ Five Lot Config categories appear in the supplied records:
 - FR2
 - FR3
 
-**Observation 3 — Neighborhood**
+**Observation 3 — Land Slope**
 
-Multiple Neighborhood categories appear in the supplied records. Their frequencies differ across the combinations of Lot Config and Neighborhood.
+Three Land Slope categories appear:
 
-**Observation 4 — Highest-frequency combination**
+- Gtl
+- Mod
+- Sev
 
-The combination below has the largest individual frequency:
+The Gtl category accounts for most of the supplied combinations.
 
-| Utilities | Lot Config | Land Slope | Neighborhood | Size    |
-| --------- | ---------- | ---------- | ------------ | ------- |
-| AllPub    | Inside     | AllPub     | NAmes        | **231** |
+**Observation 4 — Neighborhood**
 
-**Observation 5 — Frequency concentration**
+Multiple Neighborhood categories appear in the selected population. Their frequencies vary depending on the Lot Config and Land Slope combinations.
 
-The ten highest-frequency combinations account for 815 of the 1,198 houses, approximately **68.03%**.
+**Observation 5 — Highest-frequency combination**
 
-These observations describe only the selected population and the supplied combination frequencies.
+The combination of AllPub, Inside, Gtl and NAmes has the largest individual frequency, with 231 houses.
+
+**Observation 6 — Frequency concentration**
+
+The ten highest-frequency combinations account for 815 out of 1,198 houses, representing approximately 68.03% of the population.
+
+
+
+
+# **Stage 3 — Data Analysis: Categorical Combination Frequencies**
+
+## **1. Feature Information**
+
+The four categorical features being analysed are:
+
+1. Condition 1
+2. Condition 2
+3. Bldg Type
+4. House Style
+
+**Frequency measurement:** `Size`
+
+The selected population was filtered using the following conditions:
+
+- MSZoning = RL
+- Street = Pave
+- LotShape = Reg
+- LandContour = Lvl
+- Utilities = AllPub
+- LotConfig = Inside
+- LandSlope = Gtl
+- Neighborhood = NAmes
+
+These are selection conditions, not features in the combination analysis.
+
+## **2. Complete Dataset**
+
+| #  | Condition 1 | Condition 2 | Bldg Type | House Style | Size |
+| -- | ----------- | ----------- | --------- | ----------- | ---- |
+| 1  | Norm        | Norm        | 1Fam      | 1Story      | 144  |
+| 2  | Norm        | Norm        | 1Fam      | 2Story      | 8    |
+| 3  | Norm        | Norm        | 1Fam      | 1.5Fin      | 12   |
+| 4  | Norm        | Norm        | 1Fam      | SFoyer      | 2    |
+| 5  | Norm        | Norm        | 1Fam      | SLvl        | 16   |
+| 6  | Norm        | Norm        | 1Fam      | 1.5Unf      | 2    |
+| 7  | Norm        | Norm        | Duplex    | 1Story      | 7    |
+| 8  | Norm        | Norm        | Duplex    | SLvl        | 1    |
+| 9  | Norm        | Norm        | 2fmCon    | 1Story      | 1    |
+| 10 | Norm        | Norm        | 2fmCon    | SLvl        | 1    |
+| 11 | Feedr       | Norm        | 1Fam      | 1Story      | 8    |
+| 12 | Feedr       | Norm        | 1Fam      | 2Story      | 2    |
+| 13 | Feedr       | Norm        | 1Fam      | 1.5Fin      | 1    |
+| 14 | Feedr       | Norm        | 1Fam      | SFoyer      | 2    |
+| 15 | PosN        | Norm        | 1Fam      | 1Story      | 3    |
+| 16 | PosN        | Norm        | 1Fam      | 2Story      | 3    |
+
+## **3. Analysis Method**
+
+The analysis examines the frequency of each combination of four categorical features:
+
+$$  Condition1 + Condition2 + BldgType + HouseStyle $$
+
+Each record represents a unique categorical combination.
+
+The `Size` value represents the number of houses associated with that combination.
+
+## **4. Highest-Frequency Combinations**
+
+| Rank | Condition 1 | Condition 2 | Bldg Type | House Style | Size |
+| ---- | ----------- | ----------- | --------- | ----------- | ---- |
+| 1    | Norm        | Norm        | 1Fam      | 1Story      | 144  |
+| 2    | Norm        | Norm        | 1Fam      | SLvl        | 16   |
+| 3    | Norm        | Norm        | 1Fam      | 1.5Fin      | 12   |
+| 4    | Norm        | Norm        | 1Fam      | 2Story      | 8    |
+| 5    | Feedr       | Norm        | 1Fam      | 1Story      | 8    |
+| 6    | Norm        | Norm        | Duplex    | 1Story      | 7    |
+| 7    | PosN        | Norm        | 1Fam      | 1Story      | 3    |
+| 8    | PosN        | Norm        | 1Fam      | 2Story      | 3    |
+| 9    | Norm        | Norm        | 1Fam      | SFoyer      | 2    |
+| 10   | Norm        | Norm        | 1Fam      | 1.5Unf      | 2    |
+
+## **5. Frequency Analysis**
+
+The highest-frequency combination is:
+
+- Condition 1: Norm
+- Condition 2: Norm
+- Bldg Type: 1Fam
+- House Style: 1Story
+- Size: **144**
+
+The ten highest-frequency combinations represent:
+
+$$144 + 16 + 12 + 8 + 8 + 7 + 3 + 3 + 2 + 2 = 205$$
+
+Total population:
+
+$$ N=213 $$
+
+Percentage represented by the ten highest-frequency combinations:
+
+$$\frac{205}{213} \times 100 \approx 96.24\%$$
+
+
+Therefore, the ten highest-frequency combinations account for approximately **96.24%** of the houses represented by the supplied records.
+
+## **6. Observations**
+
+**Observation 1 — Condition 1**
+
+Three categories appear in the supplied records:
+
+- Norm
+- Feedr
+- PosN
+
+**Observation 2 — Condition 2**
+
+Only one category appears:
+
+\- Norm
+
+**Observation 3 — Bldg Type**
+
+Three building types appear:
+
+- 1Fam
+- Duplex
+- 2fmCon
+
+**Observation 4 — House Style**
+
+Six house styles appear:
+
+- 1Story
+- 2Story
+- 1.5Fin
+- SFoyer
+- SLvl
+- 1.5Unf
+
+**Observation 5 — Highest-frequency combination**
+
+The combination Norm + Norm + 1Fam + 1Story has the largest individual frequency, with 144 houses.
+
+**Observation 6 — Frequency concentration**
+
+The ten highest-frequency combinations account for 205 out of 213 houses, approximately 96.24%.
+
